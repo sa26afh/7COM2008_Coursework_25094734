@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="UH Campus Network Services - 7COM2008 cloud emulation static site">
+  <title>UH Campus Network Services | 7COM2008 Task 3</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>UH Campus Network Services</h1>
+    <p>Static website hosted on render.com for the 7COM2008 cloud emulation (Task 3)</p>
+    <p>Student ID: 25094734</p>
+  </header>
+
+  <nav>
+    <a href="#about">About</a> |
+    <a href="#services">Services</a> |
+    <a href="#network">Network</a> |
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <main>
+    <section id="about">
+      <h2>About this site</h2>
+      <p>This page is a simple static website kept in a GitHub repository and
+         published automatically by render.com. Host H1, inside a Mininet
+         network of three switches and two hosts, reaches it over the
+         Internet through a NAT gateway and displays it in a text browser
+         (lynx) in its xterm.</p>
+    </section>
+
+    <section id="services">
+      <h2>Campus services</h2>
+      <ul>
+        <li>UH-WiFi: WPA2 wireless access in all lecture rooms</li>
+        <li>Wired network: one switch per lecture room, joined in a ring</li>
+        <li>Server room: two application servers</li>
+        <li>Cloud hosting: this site, delivered over HTTPS by render.com</li>
+      </ul>
+    </section>
+
+    <section id="network">
+      <h2>How H1 reaches this page</h2>
+      <table>
+        <tr><th>Hop</th><th>Device</th><th>Role</th></tr>
+        <tr><td>1</td><td>H1 (10.0.0.1)</td><td>Client running lynx / curl</td></tr>
+        <tr><td>2</td><td>s1 - s2 - s3</td><td>Mininet Open vSwitch switches</td></tr>
+        <tr><td>3</td><td>nat0 (10.0.0.254)</td><td>NAT gateway to the Internet</td></tr>
+        <tr><td>4</td><td>render.com CDN</td><td>Serves index.html over HTTPS</td></tr>
+      </table>
+    </section>
+
+    <section id="contact">
+      <h2>Contact</h2>
+      <p>School of Physics, Engineering and Computer Science,
+         University of Hertfordshire, Hatfield, AL10 9AB.</p>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Student 25094734 &middot; 7COM2008 Wireless, Mobile and Cloud Networking</p>
+  </footer>
+</body>
+</html>
