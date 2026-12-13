@@ -41,13 +41,13 @@ def topology():
                              ssid=SSID, mode='g', channel='1',
                              model='DI524', range=30,
                              position='30,50,0',
-                             encrypt='wpa2', passwd=STUDENT_ID,
+                             #encrypt='wpa2', passwd=STUDENT_ID,
                              failMode='standalone')
     ap2 = net.addAccessPoint('ap2', mac='00:00:00:00:01:02',
                              ssid=SSID, mode='g', channel='11',
                              model='DI524', range=30,
                              position='80,50,0',
-                             encrypt='wpa2', passwd=STUDENT_ID,
+                             #encrypt='wpa2', passwd=STUDENT_ID,
                              failMode='standalone')
 
     info('*** Creating stations (Class C private addresses)\n')
@@ -55,11 +55,13 @@ def topology():
                           ip='192.168.10.1/24', range=20,
                           # no fixed position: STA1 is a mobile node, its
                           # start/end positions are set in net.mobility()
-                          encrypt='wpa2', passwd=STUDENT_ID)
+                          #encrypt='wpa2', passwd=STUDENT_ID
+                         )
     udp = net.addStation('UDP', mac='00:00:00:00:00:02',
                          ip='192.168.10.2/24', range=20,
                          position='85,40,0',
-                         encrypt='wpa2', passwd=STUDENT_ID)
+                         #encrypt='wpa2', passwd=STUDENT_ID
+                        )
 
     info('*** Configuring the propagation model\n')
     net.setPropagationModel(model='logDistance', exp=4)
