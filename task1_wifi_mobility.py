@@ -53,14 +53,14 @@ def topology():
     info('*** Creating stations (Class C private addresses)\n')
     sta1 = net.addStation('sta1', mac='00:00:00:00:00:01',
                           ip='192.168.10.1/24', range=20,
-                          position='30,40,0'
+                          position='30,40,0',
                           # no fixed position: STA1 is a mobile node, its
                           # start/end positions are set in net.mobility()
                           #encrypt='wpa2', passwd=STUDENT_ID
                          )
     udp = net.addStation('UDP', mac='00:00:00:00:00:02',
                          ip='192.168.10.2/24', range=20,
-                         position='85,40,0'
+                         position='85,40,0',
                          #encrypt='wpa2', passwd=STUDENT_ID
                         )
 
